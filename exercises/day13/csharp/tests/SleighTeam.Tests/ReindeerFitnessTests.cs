@@ -11,4 +11,15 @@ public class ReindeerFitnessTests
     [Fact]
     public void Sick_reindeer_cannot_fly() =>
         Assert.False(_fitness.CanFly(new Reindeer("Comet", false, [])));
+
+    [Fact]
+    public void Reindeer_cannot_fly_after_10_hours()
+    {
+        // Given a reindeer that flew 10 hours
+        var start = DateTime.Now.AddHours(-12);
+        var dasher = new Reindeer("Dasher", true, [new Flight(start, start.AddHours(10))]);
+
+        // Then it cannot fly
+        Assert.False(_fitness.CanFly(dasher));
+    }
 }
