@@ -1,0 +1,10 @@
+bin/
+obj/
+TestResults/
+*.trx
+*.user
+*.received.*
+.vs/
+.idea/
+StrykerOutput/
+coverage.json

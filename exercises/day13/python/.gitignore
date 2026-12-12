@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.pytest_cache/
+*.egg-info/
+.complexipy_cache/
+dist/
+*.received.*
+.idea/
+mutants/
+.coverage
+htmlcov/

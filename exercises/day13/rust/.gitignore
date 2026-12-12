@@ -1,0 +1,7 @@
+target/
+*.received.*
+.idea/
+*.snap.new
+*.pending-snap
+mutants.out/
+mutants.out.old/

@@ -25,5 +25,6 @@ Each challenge is independent: start with whichever one tempts you. The full cal
 | **10** | **[The changes nobody noticed](day10/README_EN.md)**<br><sub>🎯 track your tests' blind spots</sub> | Coverage tells you which lines ran. Mutation, by the tool and by hand, shows your tests' blind spots. | `Testing` | ✋ Without AI<br>⏱️ 30 min |
 | **11** | **[Elf Payroll](day11/README_EN.md)**<br><sub>🎯 fix the elf payroll</sub> | When a flag fights the change, go WET, read the flat code, then re-abstract | `AI Mindset` `Refactoring` | 🤖 With AI<br>⏱️ 40 min |
 | **12** | **[Santa's Workshop Credit Bureau](day12/README_EN.md)**<br><sub>🎯 fix the bureau's decisions</sub> | Let one failing test set the scope of the next change, whoever writes the code. | `AI Mindset` `Testing` | 🔀 AI optional<br>⏱️ 30 min |
+| **13** | **[Can Dasher Fly Again?](day13/README_EN.md)**<br><sub>🎯 compare the reviews, then decide</sub> | Judge review findings against what the ticket asks and what the code actually does. | `AI Mindset` | 🤖 With AI<br>⏱️ 20 min |
 
 <sub>🤖 with your AI assistant · ✋ assistant off, completions included · 🔀 your call</sub>

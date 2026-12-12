@@ -1,0 +1,7 @@
+target/
+out/
+*.class
+*.received.*
+.idea/
+*.iml
+.approval_tests_temp/
