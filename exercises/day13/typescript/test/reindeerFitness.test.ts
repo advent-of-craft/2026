@@ -11,4 +11,17 @@ describe("ReindeerFitness", () => {
   it("grounds a sick reindeer", () => {
     expect(fitness.canFly({ name: "Comet", healthy: false, flights: [] })).toBe(false);
   });
+
+  it("grounds a reindeer after 10 hours", () => {
+    // Given a reindeer that flew 10 hours
+    const start = new Date(Date.now() - 12 * 60 * 60 * 1000);
+    const dasher = {
+      name: "Dasher",
+      healthy: true,
+      flights: [{ start, end: new Date(start.getTime() + 10 * 60 * 60 * 1000) }],
+    };
+
+    // Then it cannot fly
+    expect(fitness.canFly(dasher)).toBe(false);
+  });
 });
