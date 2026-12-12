@@ -1,0 +1,21 @@
+# standard
+e01 REG 456.00
+e02 ON-CALL 1160.00
+e03 REG 440.00
+e06 REFUSED Timesheet above weekly cap for e06
+# night shift
+e04 REG 496.80
+e05 REFUSED Not enough rest for e05
+e07 ON-CALL 1800.00
+# peak season
+e01 REG 501.60
+e02 ON-CALL 1160.00
+e03 REG 556.60
+e06 REFUSED Timesheet above weekly cap for e06
+# peak season, night elves
+e04 REG 543.60
+e05 REFUSED Not enough rest for e05
+e07 ON-CALL 1800.00
+# overtime
+e06 OT 1170.00
+e07 ON-CALL 1800.00
