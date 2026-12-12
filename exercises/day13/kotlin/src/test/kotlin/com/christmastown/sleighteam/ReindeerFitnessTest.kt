@@ -1,5 +1,6 @@
 package com.christmastown.sleighteam
 
+import java.time.LocalDateTime
 import kotlin.test.Test
 import kotlin.test.assertFalse
 import kotlin.test.assertTrue
@@ -15,5 +16,15 @@ class ReindeerFitnessTest {
     @Test
     fun `sick reindeer cannot fly`() {
         assertFalse(fitness.canFly(Reindeer("Comet", false, emptyList())))
+    }
+
+    @Test
+    fun `reindeer cannot fly after 10 hours`() {
+        // Given a reindeer that flew 10 hours
+        val start = LocalDateTime.now().minusHours(12)
+        val dasher = Reindeer("Dasher", true, listOf(Flight(start, start.plusHours(10))))
+
+        // Then it cannot fly
+        assertFalse(fitness.canFly(dasher))
     }
 }
