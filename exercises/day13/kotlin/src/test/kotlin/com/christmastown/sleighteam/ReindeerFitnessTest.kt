@@ -18,6 +18,7 @@ class ReindeerFitnessTest {
         assertFalse(fitness.canFly(Reindeer("Comet", false, emptyList())))
     }
 
+    // TOFIX: one obvious case, written from the code. Missing: exactly 8 hours, minutes across flights, a flight across the window, and Dasher left out of the team.
     @Test
     fun `reindeer cannot fly after 10 hours`() {
         // Given a reindeer that flew 10 hours
