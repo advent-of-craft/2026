@@ -15,6 +15,7 @@ fn sick_reindeer_cannot_fly() {
     assert!(!ReindeerFitness.can_fly(&reindeer("Comet", false, vec![])));
 }
 
+// TOFIX: one obvious case, written from the code. Missing: exactly 8 hours, minutes across flights, a flight across the window, and Dasher left out of the team.
 #[test]
 fn reindeer_cannot_fly_after_10_hours() {
     // Given a reindeer that flew 10 hours

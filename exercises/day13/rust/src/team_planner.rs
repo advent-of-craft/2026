@@ -8,6 +8,7 @@ impl TeamPlanner {
     pub fn harness(&self, stable: &[Reindeer]) -> Result<Vec<Reindeer>, String> {
         let team: Vec<Reindeer> = stable
             .iter()
+            // TOFIX: SLEIGH-42 is about Dasher being harnessed. The team is picked here, and this never calls can_fly: Dasher is still harnessed tonight.
             .filter(|reindeer| reindeer.healthy)
             .take(TEAM_SIZE)
             .cloned()
