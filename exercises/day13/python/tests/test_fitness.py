@@ -14,6 +14,7 @@ def test_sick_reindeer_cannot_fly():
     assert not fitness.can_fly(Reindeer("Comet", False))
 
 
+# TOFIX: one obvious case, written from the code. Missing: exactly 8 hours, minutes across flights, a flight across the window, and Dasher left out of the team.
 def test_reindeer_cannot_fly_after_10_hours():
     # Given a reindeer that flew 10 hours
     start = datetime.now() - timedelta(hours=12)
