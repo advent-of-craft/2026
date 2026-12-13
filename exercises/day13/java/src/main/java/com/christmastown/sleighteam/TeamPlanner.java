@@ -7,6 +7,7 @@ public class TeamPlanner {
 
     public List<Reindeer> harness(List<Reindeer> stable) {
         List<Reindeer> team = stable.stream()
+                // TOFIX: SLEIGH-42 is about Dasher being harnessed. The team is picked here, and this never calls canFly: Dasher is still harnessed tonight.
                 .filter(Reindeer::healthy)
                 .limit(TEAM_SIZE)
                 .toList();
