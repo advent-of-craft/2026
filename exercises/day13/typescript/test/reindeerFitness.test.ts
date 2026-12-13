@@ -12,6 +12,7 @@ describe("ReindeerFitness", () => {
     expect(fitness.canFly({ name: "Comet", healthy: false, flights: [] })).toBe(false);
   });
 
+  // TOFIX: one obvious case, written from the code. Missing: exactly 8 hours, minutes across flights, a flight across the window, and Dasher left out of the team.
   it("grounds a reindeer after 10 hours", () => {
     // Given a reindeer that flew 10 hours
     const start = new Date(Date.now() - 12 * 60 * 60 * 1000);
