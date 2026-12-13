@@ -12,6 +12,7 @@ public class ReindeerFitnessTests
     public void Sick_reindeer_cannot_fly() =>
         Assert.False(_fitness.CanFly(new Reindeer("Comet", false, [])));
 
+    // TOFIX: one obvious case, written from the code. Missing: exactly 8 hours, minutes across flights, a flight across the window, and Dasher left out of the team.
     [Fact]
     public void Reindeer_cannot_fly_after_10_hours()
     {
