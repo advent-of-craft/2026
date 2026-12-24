@@ -1,0 +1,4 @@
+name=Tom Weber
+town=Lapinville
+age=9
+status=nice

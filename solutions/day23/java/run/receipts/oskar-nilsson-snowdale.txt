@@ -1,0 +1,4 @@
+name=Oskar Nilsson
+town=Snowdale
+age=12
+status=nice

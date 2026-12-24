@@ -1,0 +1,15 @@
+#!/usr/bin/env sh
+# North Pole Post Office. Recompiles the tool when a source changed, then runs it.
+cd "$(dirname "$0")" || exit 1
+case "$(locale charmap 2>/dev/null)" in
+  UTF-8) ;;
+  *) export LC_ALL=C.UTF-8 ;;
+esac
+CLASSES=target/post
+STAMP="$CLASSES/.compiled"
+if [ ! -f "$STAMP" ] || [ -n "$(find src/main/java -name '*.java' -newer "$STAMP" 2>/dev/null | head -n 1)" ]; then
+  rm -rf "$CLASSES" && mkdir -p "$CLASSES" || exit 1
+  javac -encoding UTF-8 -d "$CLASSES" $(find src/main/java -name '*.java') || exit 1
+  touch "$STAMP"
+fi
+exec java -cp "$CLASSES" com.christmastown.postoffice.PostOffice "$@"

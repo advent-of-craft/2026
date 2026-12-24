@@ -1,0 +1,4 @@
+child=Tom Weber
+town=Lapinville
+gift=board game
+workshop=wood-shop

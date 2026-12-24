@@ -1,0 +1,4 @@
+name=Noah Berg
+town=Frostby
+age=9
+status=nice

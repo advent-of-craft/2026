@@ -1,0 +1,5 @@
+child=Oskar Nilsson
+town=Snowdale
+gift=bike
+elf=Pepper
+at=2026-11-21T09:08:57.244235246Z

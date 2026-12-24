@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PostOffice/PostOffice.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PostOffice.Tests/PostOffice.Tests.csproj" />
+  </Folder>
+</Solution>

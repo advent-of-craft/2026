@@ -1,0 +1,4 @@
+child=Lina Haddad
+town=Frostby
+gift=paint kit
+workshop=art-corner

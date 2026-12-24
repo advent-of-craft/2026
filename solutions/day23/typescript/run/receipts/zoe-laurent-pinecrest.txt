@@ -1,0 +1,4 @@
+name=Zoé Laurent
+town=Pinecrest
+age=5
+status=nice

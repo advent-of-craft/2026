@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# North Pole Post Office. Node.js 24+ runs the TypeScript sources directly.
+cd "$(dirname "$0")" || exit 1
+exec node src/post.ts "$@"

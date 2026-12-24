@@ -1,0 +1,4 @@
+child=Emma Martin
+town=Snowdale
+gift=board game
+workshop=wood-shop

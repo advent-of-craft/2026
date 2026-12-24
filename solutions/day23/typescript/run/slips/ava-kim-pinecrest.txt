@@ -1,0 +1,4 @@
+child=Ava Kim
+town=Pinecrest
+gift=kite
+workshop=toys-west

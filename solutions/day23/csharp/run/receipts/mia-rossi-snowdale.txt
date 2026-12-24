@@ -1,0 +1,4 @@
+name=Mia Rossi
+town=Snowdale
+age=7
+status=nice

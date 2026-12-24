@@ -1,0 +1,4 @@
+name=Emma Martin
+town=Snowdale
+age=11
+status=nice

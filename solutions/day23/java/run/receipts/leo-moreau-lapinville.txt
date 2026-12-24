@@ -1,0 +1,4 @@
+name=Léo Moreau
+town=Lapinville
+age=8
+status=naughty

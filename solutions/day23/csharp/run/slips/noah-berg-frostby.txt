@@ -1,0 +1,4 @@
+child=Noah Berg
+town=Frostby
+gift=skateboard
+workshop=toys-west

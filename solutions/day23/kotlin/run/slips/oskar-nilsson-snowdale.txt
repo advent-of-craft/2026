@@ -1,0 +1,4 @@
+child=Oskar Nilsson
+town=Snowdale
+gift=bike
+workshop=toys-west

@@ -1,0 +1,4 @@
+child=Mia Rossi
+town=Snowdale
+gift=puzzle
+workshop=wood-shop

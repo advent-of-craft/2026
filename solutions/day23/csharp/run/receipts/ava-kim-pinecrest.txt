@@ -1,0 +1,4 @@
+name=Ava Kim
+town=Pinecrest
+age=6
+status=nice

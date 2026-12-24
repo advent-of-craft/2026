@@ -1,0 +1,4 @@
+child=Léo Moreau
+town=Lapinville
+gift=coal
+workshop=coal-mine

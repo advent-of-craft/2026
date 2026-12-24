@@ -1,0 +1,15 @@
+#!/usr/bin/env sh
+# North Pole Post Office. Rebuilds the tool when a source changed, then runs it.
+cd "$(dirname "$0")" || exit 1
+OUT=bin/post
+STAMP="$OUT/.built"
+LOG=bin/post-build.log
+if [ ! -f "$STAMP" ] || [ -n "$(find src \( -name bin -o -name obj \) -prune -o \( -name '*.cs' -o -name '*.csproj' \) -newer "$STAMP" -print 2>/dev/null | head -n 1)" ]; then
+  rm -rf "$OUT" && mkdir -p bin || exit 1
+  if ! dotnet build src/PostOffice -c Release -o "$OUT" --nologo -v q > "$LOG" 2>&1; then
+    cat "$LOG" >&2
+    exit 1
+  fi
+  touch "$STAMP"
+fi
+exec dotnet "$OUT/PostOffice.dll" "$@"

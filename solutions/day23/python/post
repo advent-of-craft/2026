@@ -1,0 +1,10 @@
+#!/usr/bin/env sh
+# North Pole Post Office. Runs the tool with the first Python 3.11+ it finds.
+cd "$(dirname "$0")" || exit 1
+for candidate in python3 python py; do
+  if "$candidate" -c 'import sys; sys.exit(sys.version_info < (3, 11))' >/dev/null 2>&1; then
+    exec "$candidate" -m post_office "$@"
+  fi
+done
+echo "Python 3.11 or later is needed (python3, python or py on the PATH)." >&2
+exit 1

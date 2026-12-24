@@ -1,0 +1,3 @@
+child=Zoé Laurent
+town=Pinecrest
+reason=teddy bear: no workshop has a free slot

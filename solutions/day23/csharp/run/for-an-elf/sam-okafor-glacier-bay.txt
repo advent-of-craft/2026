@@ -1,0 +1,3 @@
+child=Sam Okafor
+town=Glacier Bay
+reason=not in the Register

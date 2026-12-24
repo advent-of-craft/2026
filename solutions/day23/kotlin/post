@@ -1,0 +1,22 @@
+#!/usr/bin/env sh
+# North Pole Post Office. Rebuilds the tool when a source changed, then runs it.
+cd "$(dirname "$0")" || exit 1
+case "$(locale charmap 2>/dev/null)" in
+  UTF-8) ;;
+  *) export LC_ALL=C.UTF-8 ;;
+esac
+LIB=build/install/post-office/lib
+STAMP=build/install/post-office/.built
+LOG=build/post-build.log
+if [ ! -f "$STAMP" ] || [ -n "$(find src/main/kotlin build.gradle.kts -newer "$STAMP" 2>/dev/null | head -n 1)" ]; then
+  mkdir -p build
+  if ! ./gradlew -q --console=plain installDist > "$LOG" 2>&1; then
+    cat "$LOG" >&2
+    rm -f "$STAMP"
+    exit 1
+  fi
+  touch "$STAMP"
+fi
+JAVA=java
+if [ -n "$JAVA_HOME" ]; then JAVA="$JAVA_HOME/bin/java"; fi
+exec "$JAVA" -cp "$LIB/*" com.christmastown.postoffice.PostOfficeKt "$@"

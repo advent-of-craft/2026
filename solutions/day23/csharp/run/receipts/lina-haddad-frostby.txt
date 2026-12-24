@@ -1,0 +1,4 @@
+name=Lina Haddad
+town=Frostby
+age=9
+status=nice
