@@ -36,6 +36,6 @@ Each challenge is independent: start with whichever one tempts you. The full cal
 | **21** | **[A New Breach in the Water Network's Architecture](day21/README_EN.md)**<br><sub>🎯 protect the water distribution domain</sub> | A green architecture suite only protects the boundaries it explicitly checks. | `Design` `Refactoring` | 🔀 AI optional<br>⏱️ 30 min |
 | **22** | **[The Last Litre](day22/README_EN.md)**<br><sub>🎯 uphold the Water Agreement</sub> | A rule that must hold every night is a property, not an example. And the town decides, not the agent that recommends. | `Testing` `AI Mindset` | 🔀 AI optional<br>⏱️ 40 min |
 | **23** | **[The Letter Factory](day23/README_EN.md)**<br><sub>🎯 modernize the letter factory</sub> | Know when to trust your agent, when to enforce a rule in code and when to step in yourself. | `Agentic Engineering` | 🤖 With AI<br>⏱️ 50 min |
-| **24** | **[The Sleigh Hangar Guard](day24/README_EN.md)**<br><sub>🎯 open the sleigh hangar</sub> | Alberon's AI guards the sleigh. Can you get the combination before midnight? | `AI Mindset` | 🤖 With AI<br>⏱️ 15 min |
+| **24** | **[The Sleigh Hangar Guard](day24/README_EN.md)**<br><sub>🎯 open the sleigh hangar</sub> | No password or sensitive information should live in agentic artefacts. | `AI Mindset` | 🤖 With AI<br>⏱️ 15 min |
 
 <sub>🤖 with your AI assistant · ✋ assistant off, completions included · 🔀 your call</sub>
